@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Build & Output
+dist/
+out/
+build/
+.vite/
+
+# Key generator & private vendor tools
+generate-key.js
+
+# Environment & local state
+.env
+.env.local
+*.log
+amc_license.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
