@@ -443,8 +443,8 @@ function registerAllIpcHandlers(): void {
     return leaveService.getLeaveBalance(data.employeeId, data.year)
   })
 
-  handle('leave:allBalances', async (data: { year: number }) => {
-    return leaveService.getAllLeaveBalances(data.year)
+  handle('leave:allBalances', async (data: { year?: number }) => {
+    return leaveService.getAllLeaveBalances(data?.year || dayjs().year())
   })
 
   // ── Settings ─────────────────────────────────────────────────

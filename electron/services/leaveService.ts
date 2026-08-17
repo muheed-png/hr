@@ -187,11 +187,12 @@ export async function getLeaveBalance(employeeId: string, year: number): Promise
   }
 }
 
-export async function getAllLeaveBalances(year: number) {
+export async function getAllLeaveBalances(year?: number) {
+  const targetYear = (year && !isNaN(year)) ? year : dayjs().year()
   const emps = dbAll<DbEmp>('SELECT id FROM employees WHERE employment_status IN (\'ACTIVE\', \'PROBATION\', \'ON_LEAVE\')')
   const results = []
   for (const emp of emps) {
-    const bal = await getLeaveBalance(emp.id, year)
+    const bal = await getLeaveBalance(emp.id, targetYear)
     results.push(bal)
   }
   return results

@@ -58,8 +58,8 @@
     "copyright": "Copyright © 2026 MKA MedHR · Designed & Developed by Muheed",
     "publish": {
       "provider": "github",
-      "owner": "YOUR_GITHUB_USERNAME",
-      "repo": "AMC-HR"
+      "owner": "muheed-png",
+      "repo": "hr"
     },
     "directories": {
       "output": "release"
